@@ -1,0 +1,18 @@
+# Required dependencies
+python-dateutil==2.8.2  # For date/datetime parsing in schema inference
+pandas==2.1.4  # For CSV file reading support (optional, only if processing CSV files)
+
+# Web framework dependencies
+flask==3.0.0  # Web framework for API and UI
+flask-cors==4.0.0  # CORS support for API
+requests==2.31.0  # For API client examples
+
+# Optional dependencies (for future enhancements)
+# numpy==1.26.2  # For numerical operations
+# jsonschema==4.20.0  # For JSON schema validation
+# pydantic==2.5.3  # For data validation
+# sqlalchemy==2.0.23  # For advanced database support
+# aiosqlite==0.19.0  # For async SQLite operations
+# pyyaml==6.0.1  # For YAML configuration files
+
+
